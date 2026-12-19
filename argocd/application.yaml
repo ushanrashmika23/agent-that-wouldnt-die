@@ -6,7 +6,7 @@ kind: Application
 metadata: {name: gemini-agent, namespace: argocd, labels: {devfest: "true"}}
 spec:
   project: default
-  source: {repoURL: <your-fork-url>, path: k8s, targetRevision: main}
+  source: {repoURL: https://github.com/ushanrashmika23/agent-that-wouldnt-die, path: k8s, targetRevision: main}
   destination: {name: in-cluster, namespace: agent}
   syncPolicy:
     automated: {prune: true, selfHeal: true}
